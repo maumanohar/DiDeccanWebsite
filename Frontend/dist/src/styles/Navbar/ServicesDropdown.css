@@ -1,0 +1,160 @@
+.services-dropdown {
+  padding: 20px;
+  background: linear-gradient(135deg, rgb(250, 216, 221), #0073e6);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #0056a0;
+  margin-bottom: 20px;
+}
+
+
+.section-desc {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  font-size: 17.5px;
+  color: #000;
+  line-height: 1.6;
+  text-align:justify;
+}
+
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; 
+}
+
+
+.service-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px; /* slightly optimized */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.service-item:nth-child(even) .service-image {
+  order: 2;
+}
+.service-item:nth-child(even) .service-content {
+  order: 1;
+}
+
+
+.service-image {
+  display: flex;
+  justify-content: center;
+}
+
+.service-image img {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+
+.service-content {
+  text-align: left;
+}
+
+
+.service-content h3 {
+  font-size: 24px;
+  color: #0a1f44;
+  margin-bottom: 12px;
+}
+
+
+.service-content p {
+  font-size: 17px;
+  color: #5f6c7b;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+
+.points {
+  margin-top: 10px;
+}
+
+.points p {
+  display: flex;              
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.points p::before {
+  content: "➜";
+  color: #1e90ff;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+@media (max-width: 900px) {
+  .service-item {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 25px;
+  }
+
+  .service-content {
+    text-align: left; /* keep left */
+  }
+
+  .service-image img {
+    max-width: 100%;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .section-desc {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .service-item {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .service-content h3 {
+    font-size: 20px;
+  }
+
+  .service-content p,
+  .points p {
+    font-size: 13px;
+  }
+}
+
+
+@media (max-width: 400px) {
+
+  .service-content h3 {
+    font-size: 18px;
+  }
+
+  .service-content p,
+  .points p {
+    font-size: 12px;
+  }
+}

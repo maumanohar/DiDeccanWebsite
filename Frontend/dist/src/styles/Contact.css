@@ -1,0 +1,128 @@
+/* MAIN SECTION */
+.contact-section {
+  background: linear-gradient(135deg, #f8f9ff, rgba(10, 26, 102, 0.08));
+  padding: 80px 60px; /* reduced for better scaling */
+  font-family: "Inter", sans-serif;
+}
+
+/* TITLE */
+.title-1 {
+  font-size: 34px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 50px;
+  color: #0a1a66;
+}
+
+/* GRID */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+}
+
+/* COLUMN */
+.contact-col h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0a1a66;
+  margin-bottom: 15px;
+}
+
+.highlight {
+  font-size: 22px;
+  font-weight: 600;
+  color: #0a1a66;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.contact-col p,
+.contact-link,
+.social-link {
+  font-size: 14px;
+  color: #374151;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 8px 0;
+  line-height: 1.5;
+  word-break: break-word; /* FIX overflow */
+  transition: 0.3s;
+}
+
+.contact-col p:hover,
+.contact-link:hover,
+.social-link:hover {
+  color: #0a1a66;
+  transform: translateX(3px);
+}
+
+/* LINKS */
+.contact-link,
+.social-link {
+  text-decoration: none;
+}
+
+/* ICON */
+.contact-col svg {
+  min-width: 16px;
+  margin-top: 3px;
+  color: #0a1a66;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+
+  .contact-section {
+    padding: 60px 40px;
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .title-1 {
+    font-size: 30px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .contact-section {
+    padding: 50px 20px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .title-1 {
+    font-size: 26px;
+  }
+
+  .contact-col {
+    text-align: left;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+
+  .title-1 {
+    font-size: 22px;
+  }
+
+  .contact-col h3 {
+    font-size: 16px;
+  }
+
+  .contact-col p,
+  .contact-link,
+  .social-link {
+    font-size: 13px;
+  }
+}

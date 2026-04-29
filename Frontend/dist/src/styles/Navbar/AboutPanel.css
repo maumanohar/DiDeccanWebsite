@@ -1,0 +1,133 @@
+
+.body {
+ background: linear-gradient(135deg, lightpink, #0073e6); 
+ margin: 0;
+}
+.about-container {
+  background: transparent; 
+  color: #333;
+  padding: 4rem 2rem;
+  line-height: 1.8;
+}
+
+.heading {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  color: #0056a0;
+  position: relative;
+}
+.heading span {
+  color: #ff9800; 
+}
+.heading::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #ff9800;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+.section {
+  margin-bottom: 3rem;
+  background: #fff; 
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+.section:hover {
+  transform: translateY(-6px);
+}
+
+.about-container p,
+.list li {
+  font-size: 1.10rem;
+  margin-bottom: 1rem;
+  text-align: justify;
+  color: #444;
+}
+.list {
+  padding-left: 1.5rem;
+}
+.list li strong {
+  color: #0056a0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background:rgb(224, 221, 221);
+  padding: 1.5rem;
+  border-radius: 0.8rem;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border-left: 5px solid #0056a0;
+}
+.card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #0056a0;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.cta-btn {
+  background: #ff9800;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.cta-btn:hover {
+  background: #f0960f;
+  transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 1.8rem;
+  }
+  .about-container p,
+  .list li {
+    font-size: 1.05rem;
+  }
+}
+@media (max-width: 480px) {
+  .about-container {
+    padding: 2rem 1rem;
+  }
+  .heading {
+    font-size: 1.2rem;
+  }
+  .card h3 {
+    font-size: 1.0rem;
+  }
+   .about-container p,
+  .list li {
+    font-size: 0.8rem;
+  }
+  .cta-btn {
+  font-size: 0.8rem;
+  font-weight: bold;
+  
+}
+}
+
+
